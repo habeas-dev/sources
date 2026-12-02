@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T05:58:51.680Z",
+  "generated": "2026-12-02T05:59:14.853Z",
   "sources": [
     {
       "id": "aliexpress",
@@ -1572,11 +1572,18 @@
       "country": "ES",
       "formats": [],
       "crossDomain": [],
-      "version": "2026-12-02",
-      "minVersion": "0.10.13.3",
+      "version": "2026-12-02.1",
+      "minVersion": "0.10.13.5",
       "gaps": [],
       "contributors": [],
       "changelog": [
+        {
+          "version": "2026-12-02.1",
+          "changes": {
+            "en": "Needs Habeas 0.10.13.5 or newer, which recognises the movements and statements you already have even though the new site names them differently, so they are not saved or sent again.",
+            "es": "Requiere Habeas 0.10.13.5 o posterior, que reconoce los movimientos y extractos que ya tienes aunque la web nueva los nombre de otra forma, así que no se guardan ni se envían otra vez."
+          }
+        },
         {
           "version": "2026-12-02",
           "changes": {
@@ -1629,7 +1636,7 @@
       ],
       "url": "https://habeas-dev.github.io/sources/wizink-es.json",
       "updated": "2026-12-02T06:53:19+01:00",
-      "behaviourHash": "53f7ba10b386d6e6"
+      "behaviourHash": "ed916241c323a65f"
     }
   ]
 }
