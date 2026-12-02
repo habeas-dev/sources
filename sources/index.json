@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T05:52:54.414Z",
+  "generated": "2026-12-02T05:58:51.680Z",
   "sources": [
     {
       "id": "aliexpress",
@@ -52,7 +52,7 @@
         }
       ],
       "url": "https://habeas-dev.github.io/sources/aliexpress.json",
-      "updated": "2026-08-27T16:51:51+02:00",
+      "updated": "2026-12-02T06:53:19+01:00",
       "behaviourHash": "da3a7d1088b174b1"
     },
     {
@@ -270,7 +270,7 @@
         }
       ],
       "url": "https://habeas-dev.github.io/sources/carrefour-es.json",
-      "updated": "2026-08-27T16:51:51+02:00",
+      "updated": "2026-12-02T06:53:19+01:00",
       "behaviourHash": "5eeeec0893f04372"
     },
     {
@@ -1555,7 +1555,7 @@
         }
       ],
       "url": "https://habeas-dev.github.io/sources/traderepublic.json",
-      "updated": "2026-11-26T14:04:55+01:00",
+      "updated": "2026-12-02T06:53:19+01:00",
       "behaviourHash": "1ef3b06953608853"
     },
     {
@@ -1628,7 +1628,7 @@
         }
       ],
       "url": "https://habeas-dev.github.io/sources/wizink-es.json",
-      "updated": "2026-09-16T05:34:26+02:00",
+      "updated": "2026-12-02T06:53:19+01:00",
       "behaviourHash": "53f7ba10b386d6e6"
     }
   ]
